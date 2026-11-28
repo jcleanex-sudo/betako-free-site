@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 16:56 JST",
+  "updated_at": "2026-11-29 01:54 JST",
   "evaluated": {
     "20260803-22-6": {
       "key": "20260803-22-6",
@@ -7935,6 +7935,29 @@
       "agreement": 100.0,
       "tier": "strict",
       "evaluation_version": "main6-v1"
+    },
+    "20261128-02-7": {
+      "key": "20261128-02-7",
+      "venue": "戸田",
+      "race": 7,
+      "predicted": "1-2-6",
+      "predicted_tickets": [
+        "1-2-6",
+        "1-6-2",
+        "1-2-4",
+        "1-6-4",
+        "1-4-2",
+        "1-4-6"
+      ],
+      "actual": "1-2-5",
+      "hit": false,
+      "payout_yen": 2280,
+      "stake_yen": 600,
+      "profit_yen": -600,
+      "score": 81.1,
+      "agreement": 75.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
     }
   },
   "longshot_evaluated": {
@@ -12344,30 +12367,43 @@
       "payout_yen": 600,
       "stake_yen": 400,
       "profit_yen": -400
+    },
+    "20261128-02-7-longshot": {
+      "key": "20261128-02-7-longshot",
+      "venue": "戸田",
+      "race": 7,
+      "candidate_boat": 6,
+      "candidate_name": "折下 寛法",
+      "formation": "1-6-流し",
+      "actual": "1-2-5",
+      "hit": false,
+      "payout_yen": 2280,
+      "stake_yen": 400,
+      "profit_yen": -400
     }
   },
   "summary": {
-    "samples": 345,
+    "samples": 346,
     "hits": 150,
-    "hit_rate": 43.5,
+    "hit_rate": 43.4,
     "hit_rate_ci95": [
-      38.3,
-      48.8
+      38.2,
+      48.6
     ],
-    "net_profit_yen": -50540,
+    "net_profit_yen": -51140,
     "profit_factor": 0.58,
     "max_drawdown_yen": 54600
   },
   "tiers": {
     "strict": {
-      "samples": 345,
+      "samples": 346,
       "hits": 150,
-      "hit_rate": 43.5,
+      "hit_rate": 43.4,
       "hit_rate_ci95": [
-        38.3,
-        48.8
+        38.2,
+        48.6
       ],
-      "net_profit_yen": -50540,
+      "net_profit_yen": -51140,
       "profit_factor": 0.58,
       "max_drawdown_yen": 54600
     },
@@ -12382,14 +12418,14 @@
     }
   },
   "longshot_summary": {
-    "samples": 339,
+    "samples": 340,
     "hits": 63,
-    "hit_rate": 18.6,
+    "hit_rate": 18.5,
     "hit_rate_ci95": [
       14.8,
-      23.1
+      23.0
     ],
-    "net_profit_yen": -34280,
+    "net_profit_yen": -34680,
     "profit_factor": 0.69,
     "max_drawdown_yen": 46720
   },
@@ -14265,6 +14301,22 @@
       "net_profit_yen": -1200,
       "profit_factor": 0.0,
       "max_drawdown_yen": 1200
+    },
+    "20261128": {
+      "date": "2026-11-28",
+      "published": 3,
+      "evaluated": 1,
+      "pending": 2,
+      "samples": 1,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "hit_rate_ci95": [
+        0,
+        79.3
+      ],
+      "net_profit_yen": -600,
+      "profit_factor": 0.0,
+      "max_drawdown_yen": 600
     }
   },
   "market_evaluated": {
