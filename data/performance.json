@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 16:35 JST",
+  "updated_at": "2026-11-30 01:58 JST",
   "evaluated": {
     "20260803-22-6": {
       "key": "20260803-22-6",
@@ -7958,6 +7958,75 @@
       "agreement": 75.0,
       "tier": "strict",
       "evaluation_version": "main6-v1"
+    },
+    "20261129-20-7": {
+      "key": "20261129-20-7",
+      "venue": "若松",
+      "race": 7,
+      "predicted": "1-3-4",
+      "predicted_tickets": [
+        "1-3-4",
+        "1-4-3",
+        "1-3-5",
+        "1-4-5",
+        "1-5-3",
+        "1-5-4"
+      ],
+      "actual": "5-1-4",
+      "hit": false,
+      "payout_yen": 16220,
+      "stake_yen": 600,
+      "profit_yen": -600,
+      "score": 84.4,
+      "agreement": 100.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
+    },
+    "20261129-02-7": {
+      "key": "20261129-02-7",
+      "venue": "戸田",
+      "race": 7,
+      "predicted": "1-3-2",
+      "predicted_tickets": [
+        "1-3-2",
+        "1-2-3",
+        "1-3-6",
+        "1-2-6",
+        "1-6-3",
+        "1-6-2"
+      ],
+      "actual": "1-4-6",
+      "hit": false,
+      "payout_yen": 2570,
+      "stake_yen": 600,
+      "profit_yen": -600,
+      "score": 80.6,
+      "agreement": 75.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
+    },
+    "20261129-24-11": {
+      "key": "20261129-24-11",
+      "venue": "大村",
+      "race": 11,
+      "predicted": "1-2-6",
+      "predicted_tickets": [
+        "1-2-6",
+        "1-6-2",
+        "1-2-4",
+        "1-6-4",
+        "1-4-2",
+        "1-4-6"
+      ],
+      "actual": "1-6-2",
+      "hit": true,
+      "payout_yen": 4530,
+      "stake_yen": 600,
+      "profit_yen": 3930,
+      "score": 79.9,
+      "agreement": 100.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
     }
   },
   "longshot_evaluated": {
@@ -12380,31 +12449,70 @@
       "payout_yen": 2280,
       "stake_yen": 400,
       "profit_yen": -400
+    },
+    "20261129-24-11-longshot": {
+      "key": "20261129-24-11-longshot",
+      "venue": "大村",
+      "race": 11,
+      "candidate_boat": 5,
+      "candidate_name": "乙藤 智史",
+      "formation": "1-5-流し",
+      "actual": "1-6-2",
+      "hit": false,
+      "payout_yen": 4530,
+      "stake_yen": 400,
+      "profit_yen": -400
+    },
+    "20261129-02-7-longshot": {
+      "key": "20261129-02-7-longshot",
+      "venue": "戸田",
+      "race": 7,
+      "candidate_boat": 6,
+      "candidate_name": "佐藤 旭",
+      "formation": "1-6-流し",
+      "actual": "1-4-6",
+      "hit": false,
+      "payout_yen": 2570,
+      "stake_yen": 400,
+      "profit_yen": -400
+    },
+    "20261129-20-7-longshot": {
+      "key": "20261129-20-7-longshot",
+      "venue": "若松",
+      "race": 7,
+      "candidate_boat": 5,
+      "candidate_name": "深山 祐二",
+      "formation": "1-5-流し",
+      "actual": "5-1-4",
+      "hit": false,
+      "payout_yen": 16220,
+      "stake_yen": 400,
+      "profit_yen": -400
     }
   },
   "summary": {
-    "samples": 346,
-    "hits": 150,
-    "hit_rate": 43.4,
+    "samples": 349,
+    "hits": 151,
+    "hit_rate": 43.3,
     "hit_rate_ci95": [
       38.2,
-      48.6
+      48.5
     ],
-    "net_profit_yen": -51140,
-    "profit_factor": 0.58,
+    "net_profit_yen": -48410,
+    "profit_factor": 0.61,
     "max_drawdown_yen": 54600
   },
   "tiers": {
     "strict": {
-      "samples": 346,
-      "hits": 150,
-      "hit_rate": 43.4,
+      "samples": 349,
+      "hits": 151,
+      "hit_rate": 43.3,
       "hit_rate_ci95": [
         38.2,
-        48.6
+        48.5
       ],
-      "net_profit_yen": -51140,
-      "profit_factor": 0.58,
+      "net_profit_yen": -48410,
+      "profit_factor": 0.61,
       "max_drawdown_yen": 54600
     },
     "experimental": {
@@ -12418,15 +12526,15 @@
     }
   },
   "longshot_summary": {
-    "samples": 340,
+    "samples": 343,
     "hits": 63,
-    "hit_rate": 18.5,
+    "hit_rate": 18.4,
     "hit_rate_ci95": [
-      14.8,
-      23.0
+      14.6,
+      22.8
     ],
-    "net_profit_yen": -34680,
-    "profit_factor": 0.69,
+    "net_profit_yen": -35880,
+    "profit_factor": 0.68,
     "max_drawdown_yen": 46720
   },
   "daily": {
@@ -14317,6 +14425,22 @@
       "net_profit_yen": -600,
       "profit_factor": 0.0,
       "max_drawdown_yen": 600
+    },
+    "20261129": {
+      "date": "2026-11-29",
+      "published": 3,
+      "evaluated": 3,
+      "pending": 0,
+      "samples": 3,
+      "hits": 1,
+      "hit_rate": 33.3,
+      "hit_rate_ci95": [
+        6.1,
+        79.2
+      ],
+      "net_profit_yen": 2730,
+      "profit_factor": 3.27,
+      "max_drawdown_yen": 1200
     }
   },
   "market_evaluated": {
@@ -69203,6 +69327,430 @@
       "stake_yen": 1300,
       "profit_yen": -560,
       "evaluation_version": "five-market-ev-v1"
+    },
+    "20261129-01-12-fixed13": {
+      "key": "20261129-01-12-fixed13",
+      "venue_id": "01",
+      "venue": "桐生",
+      "race": 12,
+      "strategy": "fixed13",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "1-2-4",
+          "hit": true,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-4-2",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-1-4",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-2",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "1-2-4",
+          "hit": true,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-6",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "1-2",
+          "hit": true,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "2-1",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "1-2",
+          "hit": true,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null
+        }
+      ],
+      "hit": true,
+      "hit_count": 4,
+      "payout_yen": 930,
+      "stake_yen": 1300,
+      "profit_yen": -370,
+      "evaluation_version": "five-market-ev-v1"
+    },
+    "20261129-07-12-fixed13": {
+      "key": "20261129-07-12-fixed13",
+      "venue_id": "07",
+      "venue": "蒲郡",
+      "race": 12,
+      "strategy": "fixed13",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-4-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "1-2-3",
+          "hit": true,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "1-2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        }
+      ],
+      "hit": true,
+      "hit_count": 1,
+      "payout_yen": 320,
+      "stake_yen": 1300,
+      "profit_yen": -980,
+      "evaluation_version": "five-market-ev-v1"
+    },
+    "20261129-19-7-fixed13": {
+      "key": "20261129-19-7-fixed13",
+      "venue_id": "19",
+      "venue": "下関",
+      "race": 7,
+      "strategy": "fixed13",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-2-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-4-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-5-2",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-5-4",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "5-4-2",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-2-1",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "2-4-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "4-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "2-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "2-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "4-5",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "2-5",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        }
+      ],
+      "hit": false,
+      "hit_count": 0,
+      "payout_yen": 0,
+      "stake_yen": 1300,
+      "profit_yen": -1300,
+      "evaluation_version": "five-market-ev-v1"
+    },
+    "20261129-20-12-fixed13": {
+      "key": "20261129-20-12-fixed13",
+      "venue_id": "20",
+      "venue": "若松",
+      "race": 12,
+      "strategy": "fixed13",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-5",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-1-3",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "2-3-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-6",
+          "actual": "2-3-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null
+        }
+      ],
+      "hit": false,
+      "hit_count": 0,
+      "payout_yen": 0,
+      "stake_yen": 1300,
+      "profit_yen": -1300,
+      "evaluation_version": "five-market-ev-v1"
     }
   },
   "market_summary": {
@@ -69519,16 +70067,16 @@
     }
   },
   "portfolio_summary": {
-    "samples": 487,
-    "hits": 315,
-    "hit_rate": 64.7,
+    "samples": 491,
+    "hits": 317,
+    "hit_rate": 64.6,
     "hit_rate_ci95": [
-      60.3,
-      68.8
+      60.2,
+      68.7
     ],
-    "net_profit_yen": -149680,
-    "profit_factor": 0.57,
-    "max_drawdown_yen": 150220
+    "net_profit_yen": -153630,
+    "profit_factor": 0.56,
+    "max_drawdown_yen": 153630
   },
   "portfolio_daily": {
     "20260819": {
@@ -71002,6 +71550,22 @@
       "net_profit_yen": -360,
       "profit_factor": 0.36,
       "max_drawdown_yen": 560
+    },
+    "20261129": {
+      "date": "2026-11-29",
+      "published": 4,
+      "evaluated": 4,
+      "pending": 0,
+      "samples": 4,
+      "hits": 2,
+      "hit_rate": 50.0,
+      "hit_rate_ci95": [
+        15.0,
+        85.0
+      ],
+      "net_profit_yen": -3950,
+      "profit_factor": 0.0,
+      "max_drawdown_yen": 3950
     }
   },
   "today_venue_performance": {
@@ -150131,32 +150695,992 @@
       "profit_yen": -560,
       "evaluation_version": "logic-v4-v5-ab-v1",
       "detail_data_rate": 80.0
+    },
+    "20261129-01-12-logic-v4": {
+      "key": "20261129-01-12-logic-v4",
+      "venue_id": "01",
+      "venue": "桐生",
+      "race": 12,
+      "strategy": "legacy_v4",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "1-2-4",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 7.27
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-4-2",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.81
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.08
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.47
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-1-4",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.33
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-2",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.73
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "1-2-4",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 24.1
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-6",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 16.11
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "1-2",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 19.71
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "2-1",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 11.74
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "1-2",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 31.44
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.11
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.51
+        }
+      ],
+      "hit": true,
+      "hit_count": 4,
+      "payout_yen": 930,
+      "stake_yen": 1300,
+      "profit_yen": -370,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-01-12-logic-v5": {
+      "key": "20261129-01-12-logic-v5",
+      "venue_id": "01",
+      "venue": "桐生",
+      "race": 12,
+      "strategy": "enhanced_v5",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "1-2-4",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 7.51
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-4-2",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.88
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.12
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-1-4",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.57
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.54
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-2",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.67
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "1-2-4",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 24.92
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-6",
+          "actual": "1-2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 16.22
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "1-2",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 20.1
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "2-1",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.22
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "1-2",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 32.32
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 17.9
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "1-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.04
+        }
+      ],
+      "hit": true,
+      "hit_count": 4,
+      "payout_yen": 930,
+      "stake_yen": 1300,
+      "profit_yen": -370,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-07-12-logic-v4": {
+      "key": "20261129-07-12-logic-v4",
+      "venue_id": "07",
+      "venue": "蒲郡",
+      "race": 12,
+      "strategy": "legacy_v4",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 7.87
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.32
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.19
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.45
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-4-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.69
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.04
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "1-2-3",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 22.61
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "1-2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 17.3
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 22.74
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.31
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 33.05
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.95
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 14.82
+        }
+      ],
+      "hit": true,
+      "hit_count": 1,
+      "payout_yen": 320,
+      "stake_yen": 1300,
+      "profit_yen": -980,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-07-12-logic-v5": {
+      "key": "20261129-07-12-logic-v5",
+      "venue_id": "07",
+      "venue": "蒲郡",
+      "race": 12,
+      "strategy": "enhanced_v5",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 8.22
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.52
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.36
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.87
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-4-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.75
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-2",
+          "actual": "2-3-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.32
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "1-2-3",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 22.85
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "1-2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 17.18
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 23.83
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.56
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 34.03
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.99
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 14.61
+        }
+      ],
+      "hit": true,
+      "hit_count": 1,
+      "payout_yen": 320,
+      "stake_yen": 1300,
+      "profit_yen": -980,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-19-7-logic-v4": {
+      "key": "20261129-19-7-logic-v4",
+      "venue_id": "19",
+      "venue": "下関",
+      "race": 7,
+      "strategy": "legacy_v4",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-2-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.94
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-2-1",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.93
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-4-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.88
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-4-1",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.87
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-5-2",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.83
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-1-2",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.81
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "2-4-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 10.67
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 10.57
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "4-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.31
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "2-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.12
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "2-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.43
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "4-5",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 10.06
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 9.98
+        }
+      ],
+      "hit": false,
+      "hit_count": 0,
+      "payout_yen": 0,
+      "stake_yen": 1300,
+      "profit_yen": -1300,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-19-7-logic-v5": {
+      "key": "20261129-19-7-logic-v5",
+      "venue_id": "19",
+      "venue": "下関",
+      "race": 7,
+      "strategy": "enhanced_v5",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-2-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 2.34
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-4-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 2.27
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-5-2",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 2.17
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-5-4",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 2.03
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "5-4-2",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 2.01
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "4-2-1",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 1.96
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "2-4-5",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.74
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-4",
+          "actual": "2-3-5",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 10.28
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "4-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 7.03
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "2-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.82
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "2-4",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.85
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "4-5",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 11.02
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "2-5",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 9.81
+        }
+      ],
+      "hit": false,
+      "hit_count": 0,
+      "payout_yen": 0,
+      "stake_yen": 1300,
+      "profit_yen": -1300,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-20-12-logic-v4": {
+      "key": "20261129-20-12-logic-v4",
+      "venue_id": "20",
+      "venue": "若松",
+      "race": 12,
+      "strategy": "legacy_v4",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.96
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.12
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.04
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.71
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-5",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.61
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-1-3",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.47
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "2-3-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 20.36
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-6",
+          "actual": "2-3-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.11
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 17.32
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 11.71
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 27.41
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.12
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.09
+        }
+      ],
+      "hit": false,
+      "hit_count": 0,
+      "payout_yen": 0,
+      "stake_yen": 1300,
+      "profit_yen": -1300,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261129-20-12-logic-v5": {
+      "key": "20261129-20-12-logic-v5",
+      "venue_id": "20",
+      "venue": "若松",
+      "race": 12,
+      "strategy": "enhanced_v5",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.08
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.08
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.27
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-4",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.93
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-5",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.81
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "2-1-3",
+          "actual": "2-4-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.49
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "2-3-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 20.26
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-6",
+          "actual": "2-3-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.65
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.08
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 11.43
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 28.47
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 17.55
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "2-4",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 12.19
+        }
+      ],
+      "hit": false,
+      "hit_count": 0,
+      "payout_yen": 0,
+      "stake_yen": 1300,
+      "profit_yen": -1300,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
     }
   },
   "logic_variant_summary": {
     "legacy_v4": {
-      "samples": 323,
-      "hits": 210,
-      "hit_rate": 65.0,
+      "samples": 327,
+      "hits": 212,
+      "hit_rate": 64.8,
       "hit_rate_ci95": [
-        59.7,
-        70.0
+        59.5,
+        69.8
       ],
-      "net_profit_yen": -76660,
-      "profit_factor": 0.65,
+      "net_profit_yen": -80610,
+      "profit_factor": 0.64,
       "max_drawdown_yen": 106900
     },
     "enhanced_v5": {
-      "samples": 323,
-      "hits": 213,
-      "hit_rate": 65.9,
+      "samples": 327,
+      "hits": 215,
+      "hit_rate": 65.7,
       "hit_rate_ci95": [
-        60.6,
-        70.9
+        60.4,
+        70.7
       ],
-      "net_profit_yen": -84370,
-      "profit_factor": 0.62,
-      "max_drawdown_yen": 105010
+      "net_profit_yen": -88320,
+      "profit_factor": 0.61,
+      "max_drawdown_yen": 106940
     }
   },
   "logic_variant_daily": {
@@ -151344,6 +152868,22 @@
         "net_profit_yen": -360,
         "profit_factor": 0.36,
         "max_drawdown_yen": 560
+      },
+      "20261129": {
+        "date": "2026-11-29",
+        "published": 4,
+        "evaluated": 4,
+        "pending": 0,
+        "samples": 4,
+        "hits": 2,
+        "hit_rate": 50.0,
+        "hit_rate_ci95": [
+          15.0,
+          85.0
+        ],
+        "net_profit_yen": -3950,
+        "profit_factor": 0.0,
+        "max_drawdown_yen": 3950
       }
     },
     "enhanced_v5": {
@@ -152530,6 +154070,22 @@
         "net_profit_yen": -360,
         "profit_factor": 0.36,
         "max_drawdown_yen": 560
+      },
+      "20261129": {
+        "date": "2026-11-29",
+        "published": 4,
+        "evaluated": 4,
+        "pending": 0,
+        "samples": 4,
+        "hits": 2,
+        "hit_rate": 50.0,
+        "hit_rate_ci95": [
+          15.0,
+          85.0
+        ],
+        "net_profit_yen": -3950,
+        "profit_factor": 0.0,
+        "max_drawdown_yen": 3950
       }
     }
   }
