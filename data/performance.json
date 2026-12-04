@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 07:06 JST",
+  "updated_at": "2026-12-04 10:11 JST",
   "evaluated": {
     "20260803-22-6": {
       "key": "20260803-22-6",
@@ -72169,8 +72169,8 @@
     }
   },
   "today_venue_performance": {
-    "race_date": "2026-12-03",
-    "updated_at": "2026-12-03 06:39 JST",
+    "race_date": "2026-12-04",
+    "updated_at": "2026-12-04 10:11 JST",
     "basis": "当日朝に保存した全レース予想のうち公式結果確定済みレースのみ",
     "thresholds": {
       "minimum_samples": 5,
@@ -72178,8 +72178,95 @@
       "minimum_net_profit_yen": 0,
       "minimum_profit_factor": 1.2
     },
-    "records": {},
-    "venues": []
+    "records": {
+      "20261204-21-1": {
+        "key": "20261204-21-1",
+        "venue_id": "21",
+        "venue": "芦屋",
+        "race": 1,
+        "hit": false,
+        "actual": "4-1-5",
+        "payout_yen": 2750,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261204-21-3": {
+        "key": "20261204-21-3",
+        "venue_id": "21",
+        "venue": "芦屋",
+        "race": 3,
+        "hit": true,
+        "actual": "1-3-5",
+        "payout_yen": 1090,
+        "stake_yen": 600,
+        "profit_yen": 490
+      },
+      "20261204-23-2": {
+        "key": "20261204-23-2",
+        "venue_id": "23",
+        "venue": "唐津",
+        "race": 2,
+        "hit": false,
+        "actual": "1-3-5",
+        "payout_yen": 680,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261204-23-3": {
+        "key": "20261204-23-3",
+        "venue_id": "23",
+        "venue": "唐津",
+        "race": 3,
+        "hit": false,
+        "actual": "4-1-3",
+        "payout_yen": 2080,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261204-23-4": {
+        "key": "20261204-23-4",
+        "venue_id": "23",
+        "venue": "唐津",
+        "race": 4,
+        "hit": true,
+        "actual": "1-2-3",
+        "payout_yen": 960,
+        "stake_yen": 600,
+        "profit_yen": 360
+      }
+    },
+    "venues": [
+      {
+        "venue": "芦屋",
+        "samples": 2,
+        "hits": 1,
+        "hit_rate": 50.0,
+        "hit_rate_ci95": [
+          9.5,
+          90.5
+        ],
+        "net_profit_yen": -110,
+        "profit_factor": 0.82,
+        "max_drawdown_yen": 600,
+        "status": "サンプル不足",
+        "last_completed_race": 3
+      },
+      {
+        "venue": "唐津",
+        "samples": 3,
+        "hits": 1,
+        "hit_rate": 33.3,
+        "hit_rate_ci95": [
+          6.1,
+          79.2
+        ],
+        "net_profit_yen": -840,
+        "profit_factor": 0.3,
+        "max_drawdown_yen": 1200,
+        "status": "サンプル不足",
+        "last_completed_race": 4
+      }
+    ]
   },
   "portfolio_variant_backtest_summary": {
     "odds_aware": {
