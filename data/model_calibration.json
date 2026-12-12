@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-11 18:30 JST",
+  "updated_at": "2026-12-12 19:00 JST",
   "status": "FROZEN",
   "reason": "モデル改造停止中。データ収集と検証のみ継続",
-  "samples": 20554,
+  "samples": 20710,
   "date_range": [
     "20260726",
-    "20261210"
+    "20261211"
   ],
   "minimum_activation_samples": 800,
-  "train_samples": 16443,
-  "validation_samples": 4111,
+  "train_samples": 16568,
+  "validation_samples": 4142,
   "baseline_validation": {
-    "samples": 4111,
-    "log_loss": 1.22995,
-    "top1_accuracy": 57.94,
-    "brier": 0.59386
+    "samples": 4142,
+    "log_loss": 1.22642,
+    "top1_accuracy": 57.87,
+    "brier": 0.59316
   },
   "candidate_validation": {
-    "samples": 4111,
-    "log_loss": 1.22995,
-    "top1_accuracy": 57.94,
-    "brier": 0.59386
+    "samples": 4142,
+    "log_loss": 1.22642,
+    "top1_accuracy": 57.87,
+    "brier": 0.59316
   },
   "active_weights": {
     "national": 4.87961,
