@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:58 JST",
+  "updated_at": "2026-12-17 22:12 JST",
   "evaluated": {
     "20260803-22-6": {
       "key": "20260803-22-6",
@@ -71699,6 +71699,112 @@
       "stake_yen": 1300,
       "profit_yen": 220,
       "evaluation_version": "five-market-ev-v1"
+    },
+    "20261217-15-6-fixed13": {
+      "key": "20261217-15-6-fixed13",
+      "venue_id": "15",
+      "venue": "丸亀",
+      "race": 6,
+      "strategy": "fixed13",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-6",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-3",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-5",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "1-2-3",
+          "hit": true,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-3-6",
+          "actual": "1-2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "3-2",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "3-2",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null
+        }
+      ],
+      "hit": true,
+      "hit_count": 1,
+      "payout_yen": 370,
+      "stake_yen": 1300,
+      "profit_yen": -930,
+      "evaluation_version": "five-market-ev-v1"
     }
   },
   "market_summary": {
@@ -72015,14 +72121,14 @@
     }
   },
   "portfolio_summary": {
-    "samples": 493,
-    "hits": 319,
-    "hit_rate": 64.7,
+    "samples": 494,
+    "hits": 320,
+    "hit_rate": 64.8,
     "hit_rate_ci95": [
-      60.4,
-      68.8
+      60.5,
+      68.9
     ],
-    "net_profit_yen": -152530,
+    "net_profit_yen": -153460,
     "profit_factor": 0.56,
     "max_drawdown_yen": 153630
   },
@@ -73530,11 +73636,27 @@
       "net_profit_yen": 1100,
       "profit_factor": "∞",
       "max_drawdown_yen": 0
+    },
+    "20261217": {
+      "date": "2026-12-17",
+      "published": 1,
+      "evaluated": 1,
+      "pending": 0,
+      "samples": 1,
+      "hits": 1,
+      "hit_rate": 100.0,
+      "hit_rate_ci95": [
+        20.7,
+        100
+      ],
+      "net_profit_yen": -930,
+      "profit_factor": 0.0,
+      "max_drawdown_yen": 930
     }
   },
   "today_venue_performance": {
     "race_date": "2026-12-17",
-    "updated_at": "2026-12-17 14:58 JST",
+    "updated_at": "2026-12-17 22:12 JST",
     "basis": "当日朝に保存した全レース予想のうち公式結果確定済みレースのみ",
     "thresholds": {
       "minimum_samples": 5,
@@ -73642,6 +73764,39 @@
         "stake_yen": 600,
         "profit_yen": -600
       },
+      "20261217-03-10": {
+        "key": "20261217-03-10",
+        "venue_id": "03",
+        "venue": "江戸川",
+        "race": 10,
+        "hit": true,
+        "actual": "1-3-4",
+        "payout_yen": 1060,
+        "stake_yen": 600,
+        "profit_yen": 460
+      },
+      "20261217-03-11": {
+        "key": "20261217-03-11",
+        "venue_id": "03",
+        "venue": "江戸川",
+        "race": 11,
+        "hit": false,
+        "actual": "1-2-4",
+        "payout_yen": 1670,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-03-12": {
+        "key": "20261217-03-12",
+        "venue_id": "03",
+        "venue": "江戸川",
+        "race": 12,
+        "hit": false,
+        "actual": "2-1-5",
+        "payout_yen": 5610,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
       "20261217-05-1": {
         "key": "20261217-05-1",
         "venue_id": "05",
@@ -73741,6 +73896,28 @@
         "stake_yen": 600,
         "profit_yen": -600
       },
+      "20261217-05-11": {
+        "key": "20261217-05-11",
+        "venue_id": "05",
+        "venue": "多摩川",
+        "race": 11,
+        "hit": true,
+        "actual": "1-3-2",
+        "payout_yen": 920,
+        "stake_yen": 600,
+        "profit_yen": 320
+      },
+      "20261217-05-12": {
+        "key": "20261217-05-12",
+        "venue_id": "05",
+        "venue": "多摩川",
+        "race": 12,
+        "hit": false,
+        "actual": "4-5-6",
+        "payout_yen": 31960,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
       "20261217-06-2": {
         "key": "20261217-06-2",
         "venue_id": "06",
@@ -73782,6 +73959,149 @@
         "hit": false,
         "actual": "1-2-3",
         "payout_yen": 840,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-06-10": {
+        "key": "20261217-06-10",
+        "venue_id": "06",
+        "venue": "浜名湖",
+        "race": 10,
+        "hit": false,
+        "actual": "1-4-6",
+        "payout_yen": 7410,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-06-11": {
+        "key": "20261217-06-11",
+        "venue_id": "06",
+        "venue": "浜名湖",
+        "race": 11,
+        "hit": false,
+        "actual": "2-1-3",
+        "payout_yen": 4770,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-06-12": {
+        "key": "20261217-06-12",
+        "venue_id": "06",
+        "venue": "浜名湖",
+        "race": 12,
+        "hit": false,
+        "actual": "4-1-3",
+        "payout_yen": 52050,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-07-1": {
+        "key": "20261217-07-1",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 1,
+        "hit": true,
+        "actual": "1-5-3",
+        "payout_yen": 1200,
+        "stake_yen": 600,
+        "profit_yen": 600
+      },
+      "20261217-07-2": {
+        "key": "20261217-07-2",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 2,
+        "hit": true,
+        "actual": "1-4-5",
+        "payout_yen": 2420,
+        "stake_yen": 600,
+        "profit_yen": 1820
+      },
+      "20261217-07-3": {
+        "key": "20261217-07-3",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 3,
+        "hit": false,
+        "actual": "4-5-2",
+        "payout_yen": 7800,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-07-5": {
+        "key": "20261217-07-5",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 5,
+        "hit": false,
+        "actual": "4-2-5",
+        "payout_yen": 2910,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-07-6": {
+        "key": "20261217-07-6",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 6,
+        "hit": true,
+        "actual": "1-3-4",
+        "payout_yen": 1780,
+        "stake_yen": 600,
+        "profit_yen": 1180
+      },
+      "20261217-07-7": {
+        "key": "20261217-07-7",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 7,
+        "hit": false,
+        "actual": "3-1-4",
+        "payout_yen": 580,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-07-9": {
+        "key": "20261217-07-9",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 9,
+        "hit": true,
+        "actual": "1-3-6",
+        "payout_yen": 480,
+        "stake_yen": 600,
+        "profit_yen": -120
+      },
+      "20261217-07-10": {
+        "key": "20261217-07-10",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 10,
+        "hit": false,
+        "actual": "3-1-2",
+        "payout_yen": 9280,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-07-11": {
+        "key": "20261217-07-11",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 11,
+        "hit": false,
+        "actual": "2-1-4",
+        "payout_yen": 6890,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-07-12": {
+        "key": "20261217-07-12",
+        "venue_id": "07",
+        "venue": "蒲郡",
+        "race": 12,
+        "hit": false,
+        "actual": "2-4-1",
+        "payout_yen": 11300,
         "stake_yen": 600,
         "profit_yen": -600
       },
@@ -73859,6 +74179,28 @@
         "hit": false,
         "actual": "1-5-3",
         "payout_yen": 5970,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-08-11": {
+        "key": "20261217-08-11",
+        "venue_id": "08",
+        "venue": "常滑",
+        "race": 11,
+        "hit": false,
+        "actual": "1-4-3",
+        "payout_yen": 2480,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-08-12": {
+        "key": "20261217-08-12",
+        "venue_id": "08",
+        "venue": "常滑",
+        "race": 12,
+        "hit": false,
+        "actual": "3-4-5",
+        "payout_yen": 19140,
         "stake_yen": 600,
         "profit_yen": -600
       },
@@ -74027,6 +74369,28 @@
         "stake_yen": 600,
         "profit_yen": -600
       },
+      "20261217-13-10": {
+        "key": "20261217-13-10",
+        "venue_id": "13",
+        "venue": "尼崎",
+        "race": 10,
+        "hit": false,
+        "actual": "1-3-2",
+        "payout_yen": 2640,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-13-11": {
+        "key": "20261217-13-11",
+        "venue_id": "13",
+        "venue": "尼崎",
+        "race": 11,
+        "hit": true,
+        "actual": "1-3-2",
+        "payout_yen": 550,
+        "stake_yen": 600,
+        "profit_yen": -50
+      },
       "20261217-14-2": {
         "key": "20261217-14-2",
         "venue_id": "14",
@@ -74137,6 +74501,116 @@
         "stake_yen": 600,
         "profit_yen": 660
       },
+      "20261217-15-1": {
+        "key": "20261217-15-1",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 1,
+        "hit": false,
+        "actual": "2-4-3",
+        "payout_yen": 3800,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-2": {
+        "key": "20261217-15-2",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 2,
+        "hit": false,
+        "actual": "1-2-3",
+        "payout_yen": 860,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-4": {
+        "key": "20261217-15-4",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 4,
+        "hit": false,
+        "actual": "2-1-4",
+        "payout_yen": 2220,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-5": {
+        "key": "20261217-15-5",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 5,
+        "hit": false,
+        "actual": "4-3-6",
+        "payout_yen": 21750,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-6": {
+        "key": "20261217-15-6",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 6,
+        "hit": false,
+        "actual": "3-2-1",
+        "payout_yen": 10100,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-7": {
+        "key": "20261217-15-7",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 7,
+        "hit": false,
+        "actual": "2-6-1",
+        "payout_yen": 3100,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-9": {
+        "key": "20261217-15-9",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 9,
+        "hit": true,
+        "actual": "1-2-5",
+        "payout_yen": 680,
+        "stake_yen": 600,
+        "profit_yen": 80
+      },
+      "20261217-15-10": {
+        "key": "20261217-15-10",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 10,
+        "hit": false,
+        "actual": "1-6-3",
+        "payout_yen": 23760,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-15-11": {
+        "key": "20261217-15-11",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 11,
+        "hit": true,
+        "actual": "1-2-4",
+        "payout_yen": 910,
+        "stake_yen": 600,
+        "profit_yen": 310
+      },
+      "20261217-15-12": {
+        "key": "20261217-15-12",
+        "venue_id": "15",
+        "venue": "丸亀",
+        "race": 12,
+        "hit": false,
+        "actual": "1-5-2",
+        "payout_yen": 6750,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
       "20261217-17-1": {
         "key": "20261217-17-1",
         "venue_id": "17",
@@ -74224,6 +74698,28 @@
         "payout_yen": 2830,
         "stake_yen": 600,
         "profit_yen": -600
+      },
+      "20261217-17-11": {
+        "key": "20261217-17-11",
+        "venue_id": "17",
+        "venue": "宮島",
+        "race": 11,
+        "hit": true,
+        "actual": "1-2-3",
+        "payout_yen": 580,
+        "stake_yen": 600,
+        "profit_yen": -20
+      },
+      "20261217-17-12": {
+        "key": "20261217-17-12",
+        "venue_id": "17",
+        "venue": "宮島",
+        "race": 12,
+        "hit": true,
+        "actual": "1-4-2",
+        "payout_yen": 1060,
+        "stake_yen": 600,
+        "profit_yen": 460
       },
       "20261217-18-2": {
         "key": "20261217-18-2",
@@ -74367,6 +74863,171 @@
         "payout_yen": 23820,
         "stake_yen": 600,
         "profit_yen": -600
+      },
+      "20261217-22-10": {
+        "key": "20261217-22-10",
+        "venue_id": "22",
+        "venue": "福岡",
+        "race": 10,
+        "hit": false,
+        "actual": "1-2-6",
+        "payout_yen": 1560,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-22-11": {
+        "key": "20261217-22-11",
+        "venue_id": "22",
+        "venue": "福岡",
+        "race": 11,
+        "hit": false,
+        "actual": "1-2-4",
+        "payout_yen": 1370,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-22-12": {
+        "key": "20261217-22-12",
+        "venue_id": "22",
+        "venue": "福岡",
+        "race": 12,
+        "hit": false,
+        "actual": "3-2-1",
+        "payout_yen": 9940,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-1": {
+        "key": "20261217-24-1",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 1,
+        "hit": false,
+        "actual": "2-3-1",
+        "payout_yen": 17180,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-2": {
+        "key": "20261217-24-2",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 2,
+        "hit": true,
+        "actual": "1-3-2",
+        "payout_yen": 900,
+        "stake_yen": 600,
+        "profit_yen": 300
+      },
+      "20261217-24-3": {
+        "key": "20261217-24-3",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 3,
+        "hit": false,
+        "actual": "4-2-5",
+        "payout_yen": 10250,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-4": {
+        "key": "20261217-24-4",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 4,
+        "hit": false,
+        "actual": "1-4-2",
+        "payout_yen": 1930,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-5": {
+        "key": "20261217-24-5",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 5,
+        "hit": false,
+        "actual": "1-3-5",
+        "payout_yen": 1220,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-6": {
+        "key": "20261217-24-6",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 6,
+        "hit": false,
+        "actual": "1-3-4",
+        "payout_yen": 480,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-7": {
+        "key": "20261217-24-7",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 7,
+        "hit": false,
+        "actual": "6-5-1",
+        "payout_yen": 43420,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-8": {
+        "key": "20261217-24-8",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 8,
+        "hit": false,
+        "actual": "1-2-3",
+        "payout_yen": 1550,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-9": {
+        "key": "20261217-24-9",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 9,
+        "hit": false,
+        "actual": "1-6-2",
+        "payout_yen": 3320,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-10": {
+        "key": "20261217-24-10",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 10,
+        "hit": true,
+        "actual": "1-4-3",
+        "payout_yen": 2280,
+        "stake_yen": 600,
+        "profit_yen": 1680
+      },
+      "20261217-24-11": {
+        "key": "20261217-24-11",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 11,
+        "hit": false,
+        "actual": "1-2-5",
+        "payout_yen": 890,
+        "stake_yen": 600,
+        "profit_yen": -600
+      },
+      "20261217-24-12": {
+        "key": "20261217-24-12",
+        "venue_id": "24",
+        "venue": "大村",
+        "race": 12,
+        "hit": true,
+        "actual": "1-4-5",
+        "payout_yen": 1120,
+        "stake_yen": 600,
+        "profit_yen": 520
       }
     },
     "venues": [
@@ -74386,6 +75047,36 @@
         "last_completed_race": 12
       },
       {
+        "venue": "宮島",
+        "samples": 10,
+        "hits": 4,
+        "hit_rate": 40.0,
+        "hit_rate_ci95": [
+          16.8,
+          68.7
+        ],
+        "net_profit_yen": 1560,
+        "profit_factor": 1.43,
+        "max_drawdown_yen": 3160,
+        "status": "好調",
+        "last_completed_race": 12
+      },
+      {
+        "venue": "蒲郡",
+        "samples": 10,
+        "hits": 4,
+        "hit_rate": 40.0,
+        "hit_rate_ci95": [
+          16.8,
+          68.7
+        ],
+        "net_profit_yen": -120,
+        "profit_factor": 0.97,
+        "max_drawdown_yen": 1800,
+        "status": "WATCH",
+        "last_completed_race": 12
+      },
+      {
         "venue": "三国",
         "samples": 11,
         "hits": 3,
@@ -74399,6 +75090,51 @@
         "max_drawdown_yen": 3820,
         "status": "WATCH",
         "last_completed_race": 12
+      },
+      {
+        "venue": "大村",
+        "samples": 12,
+        "hits": 3,
+        "hit_rate": 25.0,
+        "hit_rate_ci95": [
+          8.9,
+          53.2
+        ],
+        "net_profit_yen": -2900,
+        "profit_factor": 0.46,
+        "max_drawdown_yen": 4200,
+        "status": "WATCH",
+        "last_completed_race": 12
+      },
+      {
+        "venue": "江戸川",
+        "samples": 12,
+        "hits": 3,
+        "hit_rate": 25.0,
+        "hit_rate_ci95": [
+          8.9,
+          53.2
+        ],
+        "net_profit_yen": -3170,
+        "profit_factor": 0.41,
+        "max_drawdown_yen": 3170,
+        "status": "WATCH",
+        "last_completed_race": 12
+      },
+      {
+        "venue": "尼崎",
+        "samples": 6,
+        "hits": 2,
+        "hit_rate": 33.3,
+        "hit_rate_ci95": [
+          9.7,
+          70.0
+        ],
+        "net_profit_yen": -1640,
+        "profit_factor": 0.33,
+        "max_drawdown_yen": 1800,
+        "status": "WATCH",
+        "last_completed_race": 11
       },
       {
         "venue": "徳山",
@@ -74417,51 +75153,6 @@
       },
       {
         "venue": "常滑",
-        "samples": 7,
-        "hits": 2,
-        "hit_rate": 28.6,
-        "hit_rate_ci95": [
-          8.2,
-          64.1
-        ],
-        "net_profit_yen": -2290,
-        "profit_factor": 0.24,
-        "max_drawdown_yen": 2290,
-        "status": "WATCH",
-        "last_completed_race": 10
-      },
-      {
-        "venue": "福岡",
-        "samples": 7,
-        "hits": 2,
-        "hit_rate": 28.6,
-        "hit_rate_ci95": [
-          8.2,
-          64.1
-        ],
-        "net_profit_yen": -1990,
-        "profit_factor": 0.34,
-        "max_drawdown_yen": 1990,
-        "status": "WATCH",
-        "last_completed_race": 9
-      },
-      {
-        "venue": "宮島",
-        "samples": 8,
-        "hits": 2,
-        "hit_rate": 25.0,
-        "hit_rate_ci95": [
-          7.1,
-          59.1
-        ],
-        "net_profit_yen": 1120,
-        "profit_factor": 1.31,
-        "max_drawdown_yen": 3600,
-        "status": "WATCH",
-        "last_completed_race": 10
-      },
-      {
-        "venue": "江戸川",
         "samples": 9,
         "hits": 2,
         "hit_rate": 22.2,
@@ -74469,56 +75160,71 @@
           6.3,
           54.7
         ],
-        "net_profit_yen": -2430,
-        "profit_factor": 0.42,
-        "max_drawdown_yen": 2430,
+        "net_profit_yen": -3490,
+        "profit_factor": 0.17,
+        "max_drawdown_yen": 3490,
         "status": "WATCH",
-        "last_completed_race": 9
+        "last_completed_race": 12
       },
       {
-        "venue": "尼崎",
-        "samples": 4,
-        "hits": 1,
-        "hit_rate": 25.0,
+        "venue": "丸亀",
+        "samples": 10,
+        "hits": 2,
+        "hit_rate": 20.0,
         "hit_rate_ci95": [
-          4.6,
-          69.9
+          5.7,
+          51.0
         ],
-        "net_profit_yen": -990,
-        "profit_factor": 0.45,
-        "max_drawdown_yen": 1800,
-        "status": "サンプル不足",
-        "last_completed_race": 9
+        "net_profit_yen": -4410,
+        "profit_factor": 0.08,
+        "max_drawdown_yen": 4490,
+        "status": "WATCH",
+        "last_completed_race": 12
       },
       {
-        "venue": "浜名湖",
-        "samples": 4,
-        "hits": 1,
-        "hit_rate": 25.0,
+        "venue": "福岡",
+        "samples": 10,
+        "hits": 2,
+        "hit_rate": 20.0,
         "hit_rate_ci95": [
-          4.6,
-          69.9
+          5.7,
+          51.0
         ],
-        "net_profit_yen": -1940,
-        "profit_factor": 0.0,
-        "max_drawdown_yen": 1940,
-        "status": "サンプル不足",
-        "last_completed_race": 9
+        "net_profit_yen": -3790,
+        "profit_factor": 0.21,
+        "max_drawdown_yen": 3790,
+        "status": "WATCH",
+        "last_completed_race": 12
       },
       {
         "venue": "多摩川",
-        "samples": 9,
-        "hits": 1,
-        "hit_rate": 11.1,
+        "samples": 11,
+        "hits": 2,
+        "hit_rate": 18.2,
         "hit_rate_ci95": [
-          2.0,
-          43.5
+          5.1,
+          47.7
         ],
-        "net_profit_yen": -4440,
-        "profit_factor": 0.07,
-        "max_drawdown_yen": 4440,
+        "net_profit_yen": -4720,
+        "profit_factor": 0.13,
+        "max_drawdown_yen": 4720,
         "status": "WATCH",
-        "last_completed_race": 10
+        "last_completed_race": 12
+      },
+      {
+        "venue": "浜名湖",
+        "samples": 7,
+        "hits": 1,
+        "hit_rate": 14.3,
+        "hit_rate_ci95": [
+          2.6,
+          51.3
+        ],
+        "net_profit_yen": -3740,
+        "profit_factor": 0.0,
+        "max_drawdown_yen": 3740,
+        "status": "WATCH",
+        "last_completed_race": 12
       }
     ]
   },
@@ -153595,30 +154301,270 @@
       "profit_yen": 220,
       "evaluation_version": "logic-v4-v5-ab-v1",
       "detail_data_rate": 80.0
+    },
+    "20261217-15-6-logic-v4": {
+      "key": "20261217-15-6-logic-v4",
+      "venue_id": "15",
+      "venue": "丸亀",
+      "race": 6,
+      "strategy": "legacy_v4",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.65
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-6",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.16
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.7
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-3",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.18
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-5",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.0
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.54
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "1-2-3",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 20.25
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-3-6",
+          "actual": "1-2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.57
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "3-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 19.74
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "3-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.23
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 29.11
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 19.19
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 17.75
+        }
+      ],
+      "hit": true,
+      "hit_count": 1,
+      "payout_yen": 370,
+      "stake_yen": 1300,
+      "profit_yen": -930,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
+    },
+    "20261217-15-6-logic-v5": {
+      "key": "20261217-15-6-logic-v5",
+      "venue_id": "15",
+      "venue": "丸亀",
+      "race": 6,
+      "strategy": "enhanced_v5",
+      "tickets": [
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-2",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.93
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-6",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 6.66
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-3",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.79
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-6-3",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 5.51
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-3-5",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 4.18
+        },
+        {
+          "bet_type": "trifecta",
+          "predicted": "1-2-6",
+          "actual": "3-2-1",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 3.51
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-2-3",
+          "actual": "1-2-3",
+          "hit": true,
+          "odds_at_prediction": null,
+          "model_probability": 20.57
+        },
+        {
+          "bet_type": "trio",
+          "predicted": "1-3-6",
+          "actual": "1-2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 19.69
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-3",
+          "actual": "3-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 20.78
+        },
+        {
+          "bet_type": "exacta",
+          "predicted": "1-2",
+          "actual": "3-2",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 13.09
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-3",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 30.42
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-2",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.82
+        },
+        {
+          "bet_type": "quinella",
+          "predicted": "1-6",
+          "actual": "2-3",
+          "hit": false,
+          "odds_at_prediction": null,
+          "model_probability": 18.08
+        }
+      ],
+      "hit": true,
+      "hit_count": 1,
+      "payout_yen": 370,
+      "stake_yen": 1300,
+      "profit_yen": -930,
+      "evaluation_version": "logic-v4-v5-ab-v1",
+      "detail_data_rate": 80.0
     }
   },
   "logic_variant_summary": {
     "legacy_v4": {
-      "samples": 329,
-      "hits": 214,
-      "hit_rate": 65.0,
+      "samples": 330,
+      "hits": 215,
+      "hit_rate": 65.2,
       "hit_rate_ci95": [
-        59.7,
-        70.0
+        59.9,
+        70.1
       ],
-      "net_profit_yen": -79510,
-      "profit_factor": 0.65,
+      "net_profit_yen": -80440,
+      "profit_factor": 0.64,
       "max_drawdown_yen": 106900
     },
     "enhanced_v5": {
-      "samples": 329,
-      "hits": 217,
-      "hit_rate": 66.0,
+      "samples": 330,
+      "hits": 218,
+      "hit_rate": 66.1,
       "hit_rate_ci95": [
-        60.7,
-        70.9
+        60.8,
+        71.0
       ],
-      "net_profit_yen": -87220,
+      "net_profit_yen": -88150,
       "profit_factor": 0.61,
       "max_drawdown_yen": 106940
     }
@@ -154840,6 +155786,22 @@
         "net_profit_yen": 1100,
         "profit_factor": "∞",
         "max_drawdown_yen": 0
+      },
+      "20261217": {
+        "date": "2026-12-17",
+        "published": 1,
+        "evaluated": 1,
+        "pending": 0,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0,
+        "hit_rate_ci95": [
+          20.7,
+          100
+        ],
+        "net_profit_yen": -930,
+        "profit_factor": 0.0,
+        "max_drawdown_yen": 930
       }
     },
     "enhanced_v5": {
@@ -156058,6 +157020,22 @@
         "net_profit_yen": 1100,
         "profit_factor": "∞",
         "max_drawdown_yen": 0
+      },
+      "20261217": {
+        "date": "2026-12-17",
+        "published": 1,
+        "evaluated": 1,
+        "pending": 0,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0,
+        "hit_rate_ci95": [
+          20.7,
+          100
+        ],
+        "net_profit_yen": -930,
+        "profit_factor": 0.0,
+        "max_drawdown_yen": 930
       }
     }
   }
