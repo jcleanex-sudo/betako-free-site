@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 16:16 JST",
+  "updated_at": "2026-12-30 00:48 JST",
   "evaluated": {
     "20260803-22-6": {
       "key": "20260803-22-6",
@@ -9821,6 +9821,75 @@
       "agreement": 75.0,
       "tier": "strict",
       "evaluation_version": "main6-v1"
+    },
+    "20261229-22-10": {
+      "key": "20261229-22-10",
+      "venue": "福岡",
+      "race": 10,
+      "predicted": "1-2-4",
+      "predicted_tickets": [
+        "1-2-4",
+        "1-4-2",
+        "1-2-3",
+        "1-4-3",
+        "1-3-2",
+        "1-3-4"
+      ],
+      "actual": "1-5-6",
+      "hit": false,
+      "payout_yen": 6420,
+      "stake_yen": 600,
+      "profit_yen": -600,
+      "score": 80.6,
+      "agreement": 75.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
+    },
+    "20261229-23-3": {
+      "key": "20261229-23-3",
+      "venue": "唐津",
+      "race": 3,
+      "predicted": "1-3-5",
+      "predicted_tickets": [
+        "1-3-5",
+        "1-5-3",
+        "1-3-2",
+        "1-5-2",
+        "1-2-3",
+        "1-2-5"
+      ],
+      "actual": "1-2-5",
+      "hit": true,
+      "payout_yen": 2440,
+      "stake_yen": 600,
+      "profit_yen": 1840,
+      "score": 80.5,
+      "agreement": 75.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
+    },
+    "20261229-05-8": {
+      "key": "20261229-05-8",
+      "venue": "多摩川",
+      "race": 8,
+      "predicted": "1-6-2",
+      "predicted_tickets": [
+        "1-6-2",
+        "1-2-6",
+        "1-6-3",
+        "1-2-3",
+        "1-3-6",
+        "1-3-2"
+      ],
+      "actual": "1-2-3",
+      "hit": true,
+      "payout_yen": 790,
+      "stake_yen": 600,
+      "profit_yen": 190,
+      "score": 79.8,
+      "agreement": 75.0,
+      "tier": "strict",
+      "evaluation_version": "main6-v1"
     }
   },
   "longshot_evaluated": {
@@ -15283,32 +15352,71 @@
       "payout_yen": 2010,
       "stake_yen": 400,
       "profit_yen": 1610
+    },
+    "20261229-23-3-longshot": {
+      "key": "20261229-23-3-longshot",
+      "venue": "唐津",
+      "race": 3,
+      "candidate_boat": 3,
+      "candidate_name": "山本 梨菜",
+      "formation": "1-3-流し",
+      "actual": "1-2-5",
+      "hit": false,
+      "payout_yen": 2440,
+      "stake_yen": 400,
+      "profit_yen": -400
+    },
+    "20261229-05-8-longshot": {
+      "key": "20261229-05-8-longshot",
+      "venue": "多摩川",
+      "race": 8,
+      "candidate_boat": 6,
+      "candidate_name": "杉山 貴博",
+      "formation": "1-6-流し",
+      "actual": "1-2-3",
+      "hit": false,
+      "payout_yen": 790,
+      "stake_yen": 400,
+      "profit_yen": -400
+    },
+    "20261229-22-10-longshot": {
+      "key": "20261229-22-10-longshot",
+      "venue": "福岡",
+      "race": 10,
+      "candidate_boat": 4,
+      "candidate_name": "藤丸 光一",
+      "formation": "1-4-流し",
+      "actual": "1-5-6",
+      "hit": false,
+      "payout_yen": 6420,
+      "stake_yen": 400,
+      "profit_yen": -400
     }
   },
   "summary": {
-    "samples": 427,
-    "hits": 188,
-    "hit_rate": 44.0,
+    "samples": 430,
+    "hits": 190,
+    "hit_rate": 44.2,
     "hit_rate_ci95": [
-      39.4,
-      48.8
+      39.6,
+      48.9
     ],
-    "net_profit_yen": -59550,
-    "profit_factor": 0.6,
-    "max_drawdown_yen": 61770
+    "net_profit_yen": -58120,
+    "profit_factor": 0.61,
+    "max_drawdown_yen": 61790
   },
   "tiers": {
     "strict": {
-      "samples": 427,
-      "hits": 188,
-      "hit_rate": 44.0,
+      "samples": 430,
+      "hits": 190,
+      "hit_rate": 44.2,
       "hit_rate_ci95": [
-        39.4,
-        48.8
+        39.6,
+        48.9
       ],
-      "net_profit_yen": -59550,
-      "profit_factor": 0.6,
-      "max_drawdown_yen": 61770
+      "net_profit_yen": -58120,
+      "profit_factor": 0.61,
+      "max_drawdown_yen": 61790
     },
     "experimental": {
       "samples": 0,
@@ -15321,15 +15429,15 @@
     }
   },
   "longshot_summary": {
-    "samples": 420,
+    "samples": 423,
     "hits": 79,
-    "hit_rate": 18.8,
+    "hit_rate": 18.7,
     "hit_rate_ci95": [
-      15.4,
-      22.8
+      15.3,
+      22.7
     ],
-    "net_profit_yen": -38580,
-    "profit_factor": 0.72,
+    "net_profit_yen": -39780,
+    "profit_factor": 0.71,
     "max_drawdown_yen": 46720
   },
   "daily": {
@@ -17652,6 +17760,22 @@
       "net_profit_yen": -1460,
       "profit_factor": 0.0,
       "max_drawdown_yen": 1460
+    },
+    "20261229": {
+      "date": "2026-12-29",
+      "published": 3,
+      "evaluated": 3,
+      "pending": 0,
+      "samples": 3,
+      "hits": 2,
+      "hit_rate": 66.7,
+      "hit_rate_ci95": [
+        20.8,
+        93.9
+      ],
+      "net_profit_yen": 1430,
+      "profit_factor": 3.38,
+      "max_drawdown_yen": 600
     }
   },
   "market_evaluated": {
